@@ -64,6 +64,8 @@ nothing.
 - ETL design, Delta table layout and medallion patterns. That is
   [etl-blueprints-for-agents](https://github.com/CSalcedoDataBI/etl-blueprints-for-agents).
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/spark-for-agents/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 [MIT](LICENSE).
